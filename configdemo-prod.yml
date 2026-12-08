@@ -1,5 +1,5 @@
 build:
   id: 101
   version: 1.2.3
-  name: "Updated Prod-Production-Build"
+  name: "Updated for demo Prod-Production-Build"
   type: "Production Build"
