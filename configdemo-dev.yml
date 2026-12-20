@@ -1,7 +1,7 @@
 build:
   id: 101
   version: 1.2.3
-  name: "Updated for refresh scope Dev-Production-Build"
+  name: "Updated for refresh scope with springcloud bus Dev-Production-Build"
   type: "Development Build"
 spring:
    rabbitmq:
