@@ -3,3 +3,14 @@ build:
   version: 1.2.3
   name: "Updated for refresh scope Dev-Production-Build"
   type: "Development Build"
+spring:
+   rabbitmq:
+    host: localhost
+    port: 5672
+    username: guest
+    password: guest
+management:
+  endpoint:
+    web:
+      exposure:
+        include: "*"
